@@ -20,7 +20,9 @@ jobs:
       - run: uv run pytest
 
   frontend:
-    runs-on: ubuntu-latest
+    # Playwright 1.55 does not yet support the ubuntu-latest image in the
+    # current runner fleet; pin the supported LTS image for browser tests.
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: frontend
