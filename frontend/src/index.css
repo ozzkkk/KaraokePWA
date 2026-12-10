@@ -186,3 +186,47 @@ body {
     animation: none;
   }
 }
+
+
+/* Mobile browser chrome and touch ergonomics */
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+[role="button"],
+input {
+  touch-action: manipulation;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+@media (max-width: 639px) {
+  button {
+    scroll-margin-block: 5rem;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
