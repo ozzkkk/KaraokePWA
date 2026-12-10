@@ -65,7 +65,7 @@ export function ReactionPad({ onReact, disabled = false }: ReactionPadProps) {
             disabled={disabled}
             active={flashed === reaction.type}
             onClick={() => handleReact(reaction.type)}
-            className="flex items-center justify-center py-3"
+            className="min-h-16 flex items-center justify-center py-3"
           >
             <span className="text-4xl leading-none" aria-hidden>
               {reaction.glyph}
