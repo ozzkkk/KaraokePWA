@@ -217,7 +217,7 @@ export function PlayerTab({ notice }: { notice: string | null }) {
             isPlaybackLoading
           }
           variant="accent"
-          className="py-4"
+          className="min-h-16 py-4"
         />
         <IconButton
           icon={<MaterialSymbolsFastForwardRounded className="text-5xl" />}
@@ -235,7 +235,7 @@ export function PlayerTab({ notice }: { notice: string | null }) {
         active={autoplay}
         aria-pressed={autoplay}
         disabled={isAutoplayLoading}
-        className="w-full"
+        className="min-h-12 w-full"
       >
         Autoplay: {autoplay ? "On" : "Off"}
       </Button>
@@ -255,7 +255,7 @@ export function PlayerTab({ notice }: { notice: string | null }) {
             label="Volume Down"
             onClick={() => adjustPlayerVolume(-0.1)}
             disabled={!hasEntry || volume <= 0 || isVolumeLoading}
-            className="px-3"
+            className="min-h-12 px-3"
           />
           <VolumeMeter value={volume} />
           <IconButton
