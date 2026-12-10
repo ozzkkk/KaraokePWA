@@ -81,7 +81,7 @@ export function SearchInput({
           onClick={onClick}
           onSelect={onSelect}
           placeholder={placeholder}
-          className="border-0 bevel-in focus:border-0"
+          className="min-h-12 border-0 bevel-in focus:border-0"
           inputMode="text"
           autoComplete="off"
           autoCapitalize="off"
@@ -95,7 +95,7 @@ export function SearchInput({
           onClick={handleSearch}
           disabled={!value.trim() || isSearching}
           variant="accent"
-          className="border-y-0 border-r-0 border-l-2 border-l-ka-line px-4"
+          className="min-h-12 border-y-0 border-r-0 border-l-2 border-l-ka-line px-4"
         >
           {isSearching ? searchingText : searchButtonText}
         </Button>
