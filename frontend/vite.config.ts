@@ -48,11 +48,11 @@ export default defineConfig({
         ],
       },
       manifest: {
-        name: 'PWA Karaoke',
+        name: 'KaraokePWA',
         short_name: 'Karaoke',
-        description: 'A Progressive Web App for Karaoke',
-        theme_color: '#000000',
-        background_color: '#ffffff',
+        description: 'Telefonunu kumanda olarak kullan, karaoke odanı birlikte yönet.',
+        theme_color: '#04070d',
+        background_color: '#04070d',
         display: 'standalone',
         orientation: 'portrait',
         id: '/',
@@ -60,9 +60,10 @@ export default defineConfig({
         start_url: '/',
         icons: [
           {
-            src: '/vite.svg',
+            src: '/karaoke-icon.svg',
             sizes: 'any',
-            type: 'image/svg+xml'
+            type: 'image/svg+xml',
+            purpose: 'any maskable'
           }
         ]
       }
