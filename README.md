@@ -38,3 +38,14 @@ Kaynak proje aktarımı tamamlandıktan sonra ön yüz için `cd frontend && npm
 ## Durum
 
 Şu an depo başlangıç README'si ve geliştirme takibiyle açılmıştır. Kaynak kod aktarımı ve ilk uygulama değişiklikleri henüz tamamlanmamıştır.
+
+
+## İlk mobil geliştirme adımı
+
+- [x] Telefon kumandasında alt sekme çubuğu ve güvenli ekran alanı desteği.
+- [x] Oynat/duraklat, sonraki parça, ses ve tepki kontrollerinde daha rahat dokunma alanları.
+- [x] Dar ekranlar için oda üst bilgisinin sıkıştırılması.
+- [x] KaraokePWA SVG uygulama simgesi ve PWA manifest/HTML marka bilgileri.
+- [x] Ön yüz lint ve üretim derlemesi başarılı.
+- [x] Arka uç testleri başarılı.
+- [ ] Playwright tarayıcı testleri: CI ortamı Ubuntu 26.04'e geçtiği için Playwright 1.55'in desteklediği Ubuntu 24.04'e sabitlendi; yeniden doğrulama bekleniyor.
